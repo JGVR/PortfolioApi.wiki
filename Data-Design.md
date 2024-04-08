@@ -4,7 +4,7 @@ This section provides a detailed overview of the data design, including the data
 
 ## Overview
 
-The Portfolio Project utilizes two main types of databases to store and manage data efficiently: MongoDB Atlas, a NoSQL database for storing portfolio information, and Pinecone Vector Database, a specialized database for managing vector data to enhance chatbot functionalities.
+The Portfolio API utilizes two main types of databases to store and manage data efficiently: MongoDB Atlas, a NoSQL database for storing portfolio information, and Pinecone Vector Database, a specialized database for managing vector data to enhance chatbot functionalities.
 
 ## Entities
 
@@ -24,6 +24,9 @@ The Portfolio Project utilizes two main types of databases to store and manage d
   - `emailAddress`: The person’s email address.
   - `linkedInUrl`: The URL to the person’s LinkedIn profile.
   - `gitHubUrl`: The URL to the person’s GitHub profile.
+  - `projectIds`: A list of project ids
+  - `achievementIds`: A list of achievement ids
+  - `experienceIds`: A list of experience ids
 - **Relationships**:
   - One-to-Many with Projects, Experience, and Achievements.
 
@@ -32,7 +35,6 @@ The Portfolio Project utilizes two main types of databases to store and manage d
 - **Description**: Represents projects the individual has worked on.
 - **Fields**:
   - `_id`: Unique identifier for the project.
-  - `profileId`: Identifier linking to the individual’s profile.
   - `Description`: Detailed description of the project.
   - `techStack`: Technologies used in the project.
   - `Images`: URLs to images related to the project.
@@ -45,7 +47,6 @@ The Portfolio Project utilizes two main types of databases to store and manage d
 - **Description**: Work experience records of the individual.
 - **Fields**:
   - `_id`: Unique identifier for the job experience.
-  - `profileId`: Identifier linking to the individual’s profile.
   - `companyName`: The company's name.
   - `jobTitle`: The title of the job.
   - `jobDescription`: Description of the job role.
@@ -60,11 +61,14 @@ The Portfolio Project utilizes two main types of databases to store and manage d
 - **Description**: Academic and professional achievements of the individual.
 - **Fields**:
   - `_id`: Unique identifier for the achievement.
-  - `profileId`: Identifier linking to the individual’s profile.
   - `Certificates`: Certificates earned by the individual.
   - `Degrees`: Academic degrees earned by the individual.
 - **Relationships**:
   - Many-to-One with Profiles.
+
+### Diagrams and Additional Components
+![Data Classes](https://github.com/JGVR/PortfolioApi/assets/54122915/801580c5-7762-46f0-aaf2-a4292f72a3c8)
+
 
 ## Data Security
 
