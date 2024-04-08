@@ -1,10 +1,10 @@
-# Welcome to the Portfolio Project Technical Specifications Wiki!
+# Welcome to the PortfolioApi Technical Specifications Wiki!
 
 This Wiki serves as the comprehensive documentation for the PortfolioApi, an innovative software solution designed to showcase the skills, experiences, and projects of an individual. This project is not just a portfolio; it's a demonstration of technical prowess, incorporating a robust back-end system to manage and present professional achievements effectively.
 
 ## Purpose
 
-The aim of this documentation is to provide a detailed overview of the software components that comprise the PortfolioAPI. From security measures to the intricacies of data design and storage, to the complexities of the back-end system, this Wiki covers it all. Whether you're interested in the architectural decisions, the data handling strategies, or the deployment approaches, you'll find comprehensive insights here.
+The aim of this documentation is to provide a detailed overview of the software components that comprise the PortfolioApi. From security measures to the of data design and storage, to the complexities of the API, this Wiki covers it all. Whether you're interested in the architectural decisions, the data handling strategies, or the deployment approaches, you'll find comprehensive insights here.
 
 ## Scope
 
@@ -17,7 +17,7 @@ This document delves into several key components of the software, including:
 
 ## System Overview
 
-At its core, the PortfolioApi is a dynamic portfolio software tailored to showcase the developer's capabilities to potential employers, clients, and collaborators. The software bifurcates into two primary components: a multi-page user interface and a powerful back-end system, each comprising several subcomponents designed to work in harmony. Highlights include a versatile chatbot powered by OpenAI's GPT-4, offering an interactive assistant feature, and dual database integration for robust data management.
+PortfolioAPI is a RESTful service designed to seamlessly integrate with MongoDB and Pinecone, enabling efficient CRUD operations across various collections. It serves as the backbone for user interfaces that display comprehensive portfolio information, including work experiences and projects, tailored for individuals looking to showcase their professional journey. Unique to our API is the integration of a sophisticated Chatbot, powered by OpenAI's latest GPT-4 model, which acts as a personal assistant, enriching user interaction with instant, intelligent responses to inquiries. Developed with **django, pymongo, socketIo, pinecone, langchain, GPT-4**, this API offers an unparalleled blend of functionality and user engagement.
 
 ## References
 
