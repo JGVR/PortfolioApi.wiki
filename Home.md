@@ -1,6 +1,6 @@
 # Welcome to the Portfolio Project Technical Specifications Wiki!
 
-This Wiki serves as the comprehensive documentation for the Portfolio Project, an innovative software solution designed to showcase the skills, experiences, and projects of an individual. This project is not just a portfolio; it's a demonstration of technical prowess, incorporating a robust back-end system to manage and present professional achievements effectively.
+This Wiki serves as the comprehensive documentation for the PortfolioApi, an innovative software solution designed to showcase the skills, experiences, and projects of an individual. This project is not just a portfolio; it's a demonstration of technical prowess, incorporating a robust back-end system to manage and present professional achievements effectively.
 
 ## Purpose
 
