@@ -52,7 +52,7 @@ The Portfolio API utilizes two main types of databases to store and manage data 
   - `jobDescription`: Description of the job role.
   - `startDate`: The start date of the position.
   - `endDate`: The end date of the position, if applicable.
-  - `keyProjects`: Projects undertaken during the job.
+  - `projectIds`: A list of project ids.
 - **Relationships**:
   - Many-to-One with Profiles.
 
