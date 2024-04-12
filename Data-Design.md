@@ -12,7 +12,7 @@ The Portfolio API utilizes two main types of databases to store and manage data 
 
 - **Description**: Contains information about the individual, including personal details and professional achievements.
 - **Fields**:
-  - `_id`: Unique identifier for the individual.
+  - `id`: Unique identifier for the individual.
   - `firstName`: The person’s first name.
   - `lastName`: The person’s last name.
   - `dateOfBirth`: The date the person was born.
@@ -34,7 +34,7 @@ The Portfolio API utilizes two main types of databases to store and manage data 
 
 - **Description**: Represents projects the individual has worked on.
 - **Fields**:
-  - `_id`: Unique identifier for the project.
+  - `id`: Unique identifier for the project.
   - `Description`: Detailed description of the project.
   - `techStack`: Technologies used in the project.
   - `Images`: URLs to images related to the project.
@@ -46,7 +46,7 @@ The Portfolio API utilizes two main types of databases to store and manage data 
 
 - **Description**: Work experience records of the individual.
 - **Fields**:
-  - `_id`: Unique identifier for the job experience.
+  - `id`: Unique identifier for the job experience.
   - `companyName`: The company's name.
   - `jobTitle`: The title of the job.
   - `jobDescription`: Description of the job role.
@@ -60,7 +60,7 @@ The Portfolio API utilizes two main types of databases to store and manage data 
 
 - **Description**: Academic and professional achievements of the individual.
 - **Fields**:
-  - `_id`: Unique identifier for the achievement.
+  - `id`: Unique identifier for the achievement.
   - `Certificates`: Certificates earned by the individual.
   - `Degrees`: Academic degrees earned by the individual.
 - **Relationships**:
