@@ -68,11 +68,10 @@ The Portfolio API utilizes two main types of databases to store and manage data 
 
 ### Diagrams and Additional Components
 ## Data Classes UML 
-![Data Classes](https://github.com/JGVR/PortfolioApi/assets/54122915/801580c5-7762-46f0-aaf2-a4292f72a3c8)
+![Data Classes (1)](https://github.com/JGVR/PortfolioApi/assets/54122915/c75cb558-a699-44e7-9544-f17244fb28e0)
 
 ## Collection Classes UML 
 ![Collection Classes - UML drawio](https://github.com/JGVR/PortfolioApi/assets/54122915/2e579a6b-5562-413e-ab38-321b251c56bd)
-
 
 ## Data Security
 
