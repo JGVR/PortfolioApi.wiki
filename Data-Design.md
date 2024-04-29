@@ -8,7 +8,7 @@ The Portfolio API utilizes two main types of databases to store and manage data 
 
 ## Entities
 
-### Profiles
+### Persons
 
 - **Description**: Contains information about the individual, including personal details and professional achievements.
 - **Fields**:
@@ -35,9 +35,10 @@ The Portfolio API utilizes two main types of databases to store and manage data 
 - **Description**: Represents projects the individual has worked on.
 - **Fields**:
   - `id`: Unique identifier for the project.
-  - `Description`: Detailed description of the project.
-  - `techStack`: Technologies used in the project.
-  - `Images`: URLs to images related to the project.
+  - `person_id`: Unique identifier for the person the project belongs to.
+  - `description`: Detailed description of the project.
+  - `skills`: Technologies used in the project.
+  - `images`: URLs to images related to the project.
   - `url`: Link to the project, if available.
 - **Relationships**:
   - Many-to-One with Profiles.
@@ -47,20 +48,22 @@ The Portfolio API utilizes two main types of databases to store and manage data 
 - **Description**: Work experience records of the individual.
 - **Fields**:
   - `id`: Unique identifier for the job experience.
-  - `companyName`: The company's name.
-  - `jobTitle`: The title of the job.
-  - `jobDescription`: Description of the job role.
-  - `startDate`: The start date of the position.
-  - `endDate`: The end date of the position, if applicable.
-  - `projectIds`: A list of project ids.
+  - `person_id`: Unique identifier for the person the experience belongs to.
+  - `project_ids`: A list of project ids.
+  - `company`: The company's name.
+  - `job_title`: The title of the job.
+  - `job_description`: Description of the job role.
+  - `start_date`: The start date of the position.
+  - `end_date`: The end date of the position, if applicable.
 - **Relationships**:
-  - Many-to-One with Profiles.
+  - Many-to-One with Persons and Projects.
 
 ### Achievements
 
 - **Description**: Academic and professional achievements of the individual.
 - **Fields**:
   - `id`: Unique identifier for the achievement.
+  - `person_id`: Unique identifier for the person the achievement belongs to.
   - `Certificates`: Certificates earned by the individual.
   - `Degrees`: Academic degrees earned by the individual.
 - **Relationships**:
