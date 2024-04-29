@@ -13,20 +13,20 @@ The Portfolio API utilizes two main types of databases to store and manage data 
 - **Description**: Contains information about the individual, including personal details and professional achievements.
 - **Fields**:
   - `id`: Unique identifier for the individual.
-  - `firstName`: The person’s first name.
-  - `lastName`: The person’s last name.
-  - `dateOfBirth`: The date the person was born.
+  - `first_Name`: The person’s first name.
+  - `last_Name`: The person’s last name.
+  - `date_of_birth`: The date the person was born.
   - `hobbies`: A list of hobbies the person engages in.
-  - `shortBio`: A short biography of the person.
-  - `Bio`: A full biography of the person.
-  - `countryOfBirth`: The country where the person was born.
-  - `countryOfResidence`: The country where the person resides.
-  - `emailAddress`: The person’s email address.
-  - `linkedInUrl`: The URL to the person’s LinkedIn profile.
-  - `gitHubUrl`: The URL to the person’s GitHub profile.
-  - `projectIds`: A list of project ids
-  - `achievementIds`: A list of achievement ids
-  - `experienceIds`: A list of experience ids
+  - `short_bio`: A short biography of the person.
+  - `bio`: A full biography of the person.
+  - `country_of_birth`: The country where the person was born.
+  - `country_of_residence`: The country where the person resides.
+  - `email_address`: The person’s email address.
+  - `linkedIn_url`: The URL to the person’s LinkedIn profile.
+  - `gitHub)_url`: The URL to the person’s GitHub profile.
+  - `project_ids`: A list of project ids
+  - `achievement_ids`: A list of achievement ids
+  - `experience_ids`: A list of experience ids
 - **Relationships**:
   - One-to-Many with Projects, Experience, and Achievements.
 
@@ -64,8 +64,8 @@ The Portfolio API utilizes two main types of databases to store and manage data 
 - **Fields**:
   - `id`: Unique identifier for the achievement.
   - `person_id`: Unique identifier for the person the achievement belongs to.
-  - `Certificates`: Certificates earned by the individual.
-  - `Degrees`: Academic degrees earned by the individual.
+  - `certificates`: Certificates earned by the individual.
+  - `degrees`: Academic degrees earned by the individual.
 - **Relationships**:
   - Many-to-One with Profiles.
 
