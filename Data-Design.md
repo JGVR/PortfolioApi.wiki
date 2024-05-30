@@ -70,25 +70,49 @@ The Portfolio API utilizes two main types of databases to store and manage data 
   - Many-to-One with Profiles.
 
 ## Chatbot
-
 - **Description**: A Chatbot that will act as your "Assistance" to answer questions only about you.
-### Data Classes:
-### Message(ABC)
-- **Fields**:
-  - `text`: str
-### Question(Message)
-- **Fields**:
-  - `text`: inherited from Message class. This field will hold the user's question.
-### Answer(Message)
-- **Fields**:
-  - `text`: inherited from Message class. This field will hold the chatbot answer to the user's question.
-  - `question`: A Question object. Represents the user's question.
-  - `chat_history`: Langchain ChatMessageHistory object. This field will hold the history of the conversation.
-  - `completed`: A bool object. This field represents if the answered is completed.
-- **Methods**:
-  - `from_chunks(cls, chunks: List[str], question: Question, chat_history: ChatMessageHistory) -> Answer`: Creates an answer object from chunks of text.
-  - `serialize(self) -> Dict[str, Any]`: Converts the Answer object to a Dictionary. 
-
+ ### Data Classes:
+  ### Message(ABC)
+   - **Fields**:
+     - `text`: str
+  ### Question(Message)
+   - **Fields**:
+     - `text`: inherited from Message class. This field will hold the user's question.
+  ### Answer(Message)
+   - **Fields**:
+    - `text`: inherited from Message class. This field will hold the chatbot answer to the user's question.
+    - `question`: A Question object. Represents the user's question.
+    - `chat_history`: Langchain ChatMessageHistory object. This field will hold the history of the conversation.
+    - `completed`: A bool object. This field represents if the answered is completed.
+   - **Methods**:
+    - `from_chunks(cls, chunks: List[str], question: Question, chat_history: ChatMessageHistory) -> Answer`: Creates an answer object from chunks of text.
+    - `serialize(self) -> Dict[str, Any]`: Converts the Answer object to a Dictionary.
+  ### RelevantDoc
+   - **Fields**:
+    - content: str. This field contain the content of the relevant docs that the chatbot will use as context to answer the user's question.
+   - **Methods**:
+    - `serialize(self) -> Dict[str, Any]`: Converts the RelevantDoc object to a Dictionary.
+  ### DocRetriever
+   - **Fields**:
+    - `vector_store`: Langchain MongoDBAtlasVectorSearch object. This will be used to extract the appropriate relevant docs from Atlas.
+    - `k`: int. This property will control the amount of relevant documents that will be extracted from Atlas.
+   - **Methods**:
+    - `call(self, question: Question) -> List[RelevantDoc]`: method used to call the service class which will extract the relevant docs from Atlas.
+  ### FollowUpQuestionBuilder
+   - **Fields**:
+    - `llm`: Langchain ChatOpenAI Object. This will be used to call the appropriate OpenAI llm.
+   - **Methods**:
+    - `call(self, question: Question, chat_history_summary: str) -> Question`: method used to call the service class which will reconstruct the user's question taking into account the conversation's history.
+  ### ChatHistorySummarizer
+   - **Fields**:
+    - `llm`: Langchain ChatOpenAI Object. This will be used to call the appropriate OpenAI llm.
+   - **Methods**:
+    - `call(self, chat_history: ChatMessageHistory) -> str`: method used to call the service class which will summarize the conversation.
+  ### ChatBot
+   - **Fields**:
+    - `llm`: Langchain ChatOpenAI Object. This will be used to call the appropriate OpenAI llm.
+   - **Methods**:
+    - `call(self, question: Question, chat_history_summary: str, relevant_docs: List[RelevantDoc]) -> str`: method used to call the service class which stream the chatbot response.
 ## Diagrams and Additional Components
 ### Model Data Classes UML 
 ![Data Classes drawio](https://github.com/JGVR/PortfolioApi/assets/54122915/820a4090-58f3-464f-97b4-e2a203efb25e)
