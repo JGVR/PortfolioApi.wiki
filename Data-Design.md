@@ -69,8 +69,12 @@ The Portfolio API utilizes two main types of databases to store and manage data 
 - **Relationships**:
   - Many-to-One with Profiles.
 
+## Chatbot
+
+- **Description**: Chatbot that will answer user's questions. This chatbot will be utilized as "Your Assistance".
+
 ### Diagrams and Additional Components
-## Data Classes UML 
+## Model Data Classes UML 
 ![Data Classes drawio](https://github.com/JGVR/PortfolioApi/assets/54122915/820a4090-58f3-464f-97b4-e2a203efb25e)
 
 
