@@ -72,8 +72,22 @@ The Portfolio API utilizes two main types of databases to store and manage data 
 ## Chatbot
 
 - **Description**: A Chatbot that will act as your "Assistance" to answer questions only about you.
-###Data Classes:
-
+### Data Classes:
+### Message(ABC)
+- **Fields**:
+  - `text`: str
+### Question(Message)
+- **Fields**:
+  - `text`: inherited from Message class. This field will hold the user's question.
+### Answer(Message)
+- **Fields**:
+  - `text`: inherited from Message class. This field will hold the chatbot answer to the user's question.
+  - `question`: A Question object. Represents the user's question.
+  - `chat_history`: Langchain ChatMessageHistory object. This field will hold the history of the conversation.
+  - `completed`: A bool object. This field represents if the answered is completed.
+- **Methods**:
+  - `from_chunks(cls, chunks: List[str], question: Question, chat_history: ChatMessageHistory) -> Answer`: Creates an answer object from chunks of text.
+  - `serialize(self) -> Dict[str, Any]`: Converts the Answer object to a Dictionary. 
 
 ## Diagrams and Additional Components
 ### Model Data Classes UML 
