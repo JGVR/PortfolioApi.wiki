@@ -8,11 +8,11 @@ The Portfolio API utilizes two main types of databases to store and manage data 
 
 ## Entities
 
-### Persons
+### Users
 
 - **Description**: Contains information about the individual, including personal details and professional achievements.
 - **Fields**:
-  - `id`: Unique identifier for the individual.
+  - `id`: Unique identifier for the user.
   - `first_Name`: The person’s first name.
   - `last_Name`: The person’s last name.
   - `date_of_birth`: The date the person was born.
@@ -24,9 +24,6 @@ The Portfolio API utilizes two main types of databases to store and manage data 
   - `email_address`: The person’s email address.
   - `linkedIn_url`: The URL to the person’s LinkedIn profile.
   - `gitHub)_url`: The URL to the person’s GitHub profile.
-  - `project_ids`: A list of project ids
-  - `achievement_ids`: A list of achievement ids
-  - `experience_ids`: A list of experience ids
 - **Relationships**:
   - One-to-Many with Projects, Experience, and Achievements.
 
@@ -35,20 +32,20 @@ The Portfolio API utilizes two main types of databases to store and manage data 
 - **Description**: Represents projects the individual has worked on.
 - **Fields**:
   - `id`: Unique identifier for the project.
-  - `person_id`: Unique identifier for the person the project belongs to.
+  - `user_id`: Unique identifier for the user the project belongs to.
   - `description`: Detailed description of the project.
   - `skills`: Technologies used in the project.
   - `images`: URLs to images related to the project.
   - `url`: Link to the project, if available.
 - **Relationships**:
-  - Many-to-One with Profiles.
+  - Many-to-One with Users.
 
 ### Experience
 
 - **Description**: Work experience records of the individual.
 - **Fields**:
   - `id`: Unique identifier for the job experience.
-  - `person_id`: Unique identifier for the person the experience belongs to.
+  - `user_id`: Unique identifier for the user the experience belongs to.
   - `project_ids`: A list of project ids.
   - `company`: The company's name.
   - `job_title`: The title of the job.
@@ -56,18 +53,18 @@ The Portfolio API utilizes two main types of databases to store and manage data 
   - `start_date`: The start date of the position.
   - `end_date`: The end date of the position, if applicable.
 - **Relationships**:
-  - Many-to-One with Persons and Projects.
+  - Many-to-One with Users and Projects.
 
 ### Achievements
 
 - **Description**: Academic and professional achievements of the individual.
 - **Fields**:
   - `id`: Unique identifier for the achievement.
-  - `person_id`: Unique identifier for the person the achievement belongs to.
+  - `user_id`: Unique identifier for the user the achievement belongs to.
   - `certificates`: Certificates earned by the individual.
   - `degrees`: Academic degrees earned by the individual.
 - **Relationships**:
-  - Many-to-One with Profiles.
+  - Many-to-One with Users.
 
 ## Chatbot
 - **Description**: A Chatbot that will act as your "Assistance" to answer questions only about you.
