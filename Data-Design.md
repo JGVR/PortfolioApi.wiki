@@ -7,7 +7,8 @@ This section provides a detailed overview of the data design, including the data
 The Portfolio API utilizes two main types of databases to store and manage data efficiently: MongoDB Atlas, a NoSQL database for storing portfolio information, and Pinecone Vector Database, a specialized database for managing vector data to enhance chatbot functionalities.
 
 ### Model Data Classes UML 
-![Data Classes](https://github.com/JGVR/PortfolioApi/assets/54122915/d8cdf97d-16af-4527-8769-87ee0f187aab)
+![Data Classes drawio (1)](https://github.com/JGVR/PortfolioApi/assets/54122915/646a116e-2415-413d-aad9-d1a4769cda18)
+
 
 
 ## Entities
